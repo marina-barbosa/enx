@@ -1,4 +1,5 @@
 import 'package:enx/pages/login.dart';
+import 'package:enx/pages/sexual_orientation_profile.dart';
 import 'package:flutter/material.dart';
 
 void main() {
@@ -15,7 +16,8 @@ class MyApp extends StatelessWidget {
       title: 'Enx',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(colorScheme: .fromSeed(seedColor: Colors.deepPurple)),
-      home: Login(),
+      home: SexualOrientationProfile(),
+      // home: Login(),
     );
   }
 }
