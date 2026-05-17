@@ -1,3 +1,4 @@
+import "package:enx/services/support_widget.dart";
 import "package:flutter/material.dart";
 
 class Login extends StatefulWidget {
@@ -29,10 +30,17 @@ class _LoginState extends State<Login> {
         child: Column(
           children: [
             SizedBox(height: 50.0),
-            Image.asset('assets/images/logo.png', height: 350, width: 350, fit: BoxFit.cover),
-            Text("Ao tocar em 'Continuar', você concorda com nossos Termos.\nSaiba como processamos seus dados em nossa\nPolítica de Privacidade e Política de Cookies.",
-            textAlign: TextAlign.center,
-            style: TextStyle(color: Colors.white, fontFamily: 'Poppins', fontSize: width * 0.030)),
+            Image.asset(
+              'assets/images/logo.png',
+              height: 350,
+              width: 350,
+              fit: BoxFit.cover,
+            ),
+            Text(
+              "Ao tocar em 'Continuar', você concorda com nossos Termos.\nSaiba como processamos seus dados em nossa\nPolítica de Privacidade e Política de Cookies.",
+              textAlign: TextAlign.center,
+              style: AppWidget.whiteBoldTextStyle(context, 0.03),
+            ),
             SizedBox(height: 40.0),
             Container(
               padding: EdgeInsets.only(left: 20.0, right: 20.0),
@@ -41,14 +49,28 @@ class _LoginState extends State<Login> {
               width: MediaQuery.of(context).size.width,
               decoration: BoxDecoration(
                 color: Colors.white,
-                borderRadius: BorderRadius.circular(10.0),
+                borderRadius: BorderRadius.circular(50.0),
               ),
               child: Row(
                 children: [
-                  Image.asset('assets/images/google1.png', height: 50, width: 50, fit: BoxFit.cover),
+                  Image.asset(
+                    'assets/images/google1.png',
+                    height: 40,
+                    width: 40,
+                    fit: BoxFit.cover,
+                  ),
+                  SizedBox(width: 40.0),
+                  Text(
+                    "Continue with Google",
+                    style: AppWidget.whiteBoldTextStyle(
+                      context,
+                      0.04,
+                      color: Colors.black,
+                    ),
+                  ),
                 ],
               ),
-            )
+            ),
           ],
         ),
       ),
